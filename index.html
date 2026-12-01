@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/nexus-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,11 +26,11 @@
 
 <main>
   <section class="hero">
-    <img id="src" class="mark" src="assets/nexus-mark.svg" alt="" aria-hidden="true">
+    <img class="mark" src="assets/nexus-mark.svg" alt="" aria-hidden="true">
     <div class="wrap">
-      <p class="chip active reveal">Studio</p>
-      <h1 class="reveal d1" style="margin-top:26px">We build the tools<br>we <span class="grad-text">want to use.</span></h1>
-      <p class="lead reveal d2">A small studio for hobby projects: a web operating system, a VR experiment, a day planner, and a pitch-to-MIDI tool. Some of it is already on GitHub; the rest is still in the workshop.</p>
+      <span class="chip active reveal">Studio</span>
+      <h1 class="reveal d1" style="margin-top:28px">We build the tools<br>we <span class="grad-text">want to use.</span></h1>
+      <p class="lead reveal d2" style="max-width:52ch;color:var(--dim);font-size:clamp(17px,1.6vw,20px)">A small studio for hobby projects: a web operating system, a VR experiment, a day planner, and a pitch-to-MIDI tool. Some of it is already on GitHub; the rest is still in the workshop.</p>
       <div class="btns reveal d3">
         <a class="btn primary" href="#projects">See the projects</a>
         <a class="btn ghost" href="https://github.com/roblesraje1-design" rel="noopener">View on GitHub</a>
@@ -38,55 +38,81 @@
     </div>
   </section>
 
-  <div class="wrap bay" id="bay">
-    <svg id="cables" aria-hidden="true"></svg>
-    <div class="grid" id="projects">
+  <section id="projects" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Four projects, at different stages.</h2>
+        <p>Each project has its own page with its status, what it does, and what it is built with.</p>
+      </div>
 
-      <a class="card reveal" data-cable href="arcos/">
-        <span class="socket"></span>
-        <div class="row"><span class="chip active">Active</span><span class="index">01</span></div>
-        <h3>ArcOS</h3>
-        <p>A standalone web operating system with full-screen productivity panels, live previews, and an app engine built on iframes.</p>
-        <div class="more"><span>Open project →</span></div>
-      </a>
+      <div class="bento">
+        <a class="tile span4 reveal" href="arcos/">
+          <div class="tile-vis vis-arcos">
+            <div class="win win-a"><i></i><i></i><i></i></div>
+            <div class="win win-b"><i></i><i></i></div>
+            <span class="tag">web os · 1.2</span>
+          </div>
+          <div class="tile-body">
+            <div class="row"><span class="chip active">Active</span><span class="index">01</span></div>
+            <h3>ArcOS</h3>
+            <p>A standalone web operating system with full-screen productivity panels, live previews, and an app engine built on iframes.</p>
+            <div class="more"><span>Open project →</span></div>
+          </div>
+        </a>
 
-      <a class="card reveal d1" data-cable href="auraxr/">
-        <span class="socket"></span>
-        <div class="row"><span class="chip active">Active</span><span class="index">02</span></div>
-        <h3>AuraXR</h3>
-        <p>Mobile VR and AR from a phone, with head tracking, camera passthrough, and anchored objects. Based on brenpoly's CardboardXR.</p>
-        <div class="more"><span>Open project →</span></div>
-      </a>
+        <a class="tile span2 reveal d1" href="auraxr/">
+          <div class="tile-vis vis-aura">
+            <span class="ring r3"></span><span class="ring r2"></span><span class="ring r1"></span><span class="core"></span>
+          </div>
+          <div class="tile-body">
+            <div class="row"><span class="chip active">Active</span><span class="index">02</span></div>
+            <h3>AuraXR</h3>
+            <p>VR and AR from a phone and a cardboard viewer, with objects anchored to the room. Based on brenpoly's CardboardXR.</p>
+            <div class="more"><span>Open project →</span></div>
+          </div>
+        </a>
 
-      <a class="card reveal" data-cable href="daychain/">
-        <span class="socket"></span>
-        <div class="row"><span class="chip">In progress</span><span class="index">03</span></div>
-        <h3>DayChain</h3>
-        <p>An Android day planner that runs your day as a chain of timed blocks. Each block starts the next one when it ends.</p>
-        <div class="more"><span>Open project →</span></div>
-      </a>
+        <a class="tile span2 reveal" href="daychain/">
+          <div class="tile-vis vis-chain">
+            <div class="blk"><span>Focus<small>Deep work</small></span><time>50 min</time></div>
+            <div class="blk"><span>Break<small>Stretch, water</small></span><time>10 min</time></div>
+            <div class="blk anchor"><span>Lunch call<small>Pinned to 13:00</small></span><time>13:00</time></div>
+          </div>
+          <div class="tile-body">
+            <div class="row"><span class="chip">In progress</span><span class="index">03</span></div>
+            <h3>DayChain</h3>
+            <p>An Android day planner that runs your day as a chain of timed blocks. Each block starts the next one when it ends.</p>
+            <div class="more"><span>Open project →</span></div>
+          </div>
+        </a>
 
-      <a class="card reveal d1" data-cable href="pitchcraft/">
-        <span class="socket"></span>
-        <div class="row"><span class="chip">In progress</span><span class="index">04</span></div>
-        <h3>PitchCraft</h3>
-        <p>A desktop app that listens to your voice or instrument, detects pitch, and sends it out as MIDI.</p>
-        <div class="more"><span>Open project →</span></div>
-      </a>
-
+        <a class="tile span4 reveal d1" href="pitchcraft/">
+          <div class="tile-vis vis-shot">
+            <img src="assets/pitchcraft.png" alt="PitchCraft main window" width="1380" height="860" loading="lazy">
+          </div>
+          <div class="tile-body">
+            <div class="row"><span class="chip">In progress</span><span class="index">04</span></div>
+            <h3>PitchCraft</h3>
+            <p>A desktop app that listens to your voice or instrument, detects pitch, and sends it out as MIDI.</p>
+            <div class="more"><span>Open project →</span></div>
+          </div>
+        </a>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <section id="studio">
+  <section id="studio" style="padding-top:0">
     <div class="wrap split">
       <div class="reveal">
-        <p class="chip">The studio</p>
+        <span class="chip">The studio</span>
         <h2 style="margin-top:22px">Hobby projects, taken seriously.</h2>
+        <p class="about-line" style="margin-top:28px;color:var(--dim);font-size:clamp(18px,2vw,22px)">Nexus is an umbrella for the things we make on our own time. Each one gets its own page, its own status, and its own honest credits.</p>
       </div>
-      <div class="reveal d1">
-        <p class="about-line">Nexus is an umbrella for the things we make on our own time. Some are experiments, some are tools we use daily, and some are still in the workshop. Each one gets its own page, its own status, and its own honest credits.</p>
-        <p class="small" style="margin-top:26px">Built by hand, shipped when it's ready.</p>
-      </div>
+      <dl class="studio-list reveal d1">
+        <div><dt>What it is</dt><dd>Hobby projects, made on our own time. Not a company.</dd></div>
+        <div><dt>Status</dt><dd>Every project says whether it is active or still in progress.</dd></div>
+        <div><dt>Credits</dt><dd>Forks and remixes name the original project they are based on.</dd></div>
+      </dl>
     </div>
   </section>
 </main>

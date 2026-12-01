@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nexus Tech · We build the tools we want to use</title>
+  <title>Nexus Tech · Professional hobbyists</title>
   <meta name="description" content="Nexus Tech is our studio for hobby projects: ArcOS, AuraXR, DayChain, and PitchCraft.">
   <link rel="icon" href="assets/nexus-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +29,7 @@
     <img class="mark" src="assets/nexus-mark.svg" alt="" aria-hidden="true">
     <div class="wrap">
       <span class="chip active reveal">Studio</span>
-      <h1 class="reveal d1" style="margin-top:28px">We build the tools<br>we <span class="grad-text">want to use.</span></h1>
+      <h1 class="reveal d1" style="margin-top:28px">Professional<br><span class="grad-text">hobbyists.</span></h1>
       <p class="lead reveal d2" style="max-width:52ch;color:var(--dim);font-size:clamp(17px,1.6vw,20px)">A small studio for hobby projects: a web operating system, a VR experiment, a day planner, and a pitch-to-MIDI tool. Some of it is already on GitHub; the rest is still in the workshop.</p>
       <div class="btns reveal d3">
         <a class="btn primary" href="#projects">See the projects</a>
@@ -87,8 +87,17 @@
         </a>
 
         <a class="tile span4 reveal d1" href="pitchcraft/">
-          <div class="tile-vis vis-shot">
-            <img src="assets/pitchcraft.png" alt="PitchCraft main window" width="1380" height="860" loading="lazy">
+          <div class="tile-vis vis-pitch">
+            <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="pw" x1="0" x2="1"><stop offset="0" stop-color="#ff5a3c"/><stop offset=".5" stop-color="#ff0a2c"/><stop offset="1" stop-color="#7a0614"/></linearGradient>
+              </defs>
+              <path d="M0 150 C40 90 70 210 110 150 S180 80 220 150 S300 220 340 150 S420 80 460 150 S540 210 600 150" fill="none" stroke="url(#pw)" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="340" cy="150" r="7" fill="#f5f2f2"/>
+              <circle cx="340" cy="150" r="18" fill="none" stroke="#ff0a2c" stroke-opacity=".6" stroke-width="1.5"/>
+            </svg>
+            <span class="pitch-note">A4 · 440.2 Hz</span>
+            <div class="pitch-keys" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           </div>
           <div class="tile-body">
             <div class="row"><span class="chip">In progress</span><span class="index">04</span></div>

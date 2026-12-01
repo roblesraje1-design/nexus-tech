@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="AuraXR concept render">
+<defs>
+<radialGradient id="bg" cx="60%" cy="45%" r="75%"><stop offset="0" stop-color="#170407"/><stop offset="1" stop-color="#010101"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a4c"/><stop offset=".55" stop-color="#ff0a2c"/><stop offset="1" stop-color="#8f0716"/></linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3b4e"/><stop offset="1" stop-color="#7a0614"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<radialGradient id="floorfade" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ff0a2c" stop-opacity=".22"/><stop offset="1" stop-color="#ff0a2c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<rect x="0" y="380" width="1200" height="370" fill="url(#floorfade)"/>
+<g stroke="#ff0a2c" stroke-opacity=".28" stroke-width="1.5" fill="none">
+  <line x1="640" y1="380" x2="-200" y2="750"/><line x1="640" y1="380" x2="0" y2="750"/><line x1="640" y1="380" x2="250" y2="750"/>
+  <line x1="640" y1="380" x2="450" y2="750"/><line x1="640" y1="380" x2="640" y2="750"/><line x1="640" y1="380" x2="830" y2="750"/>
+  <line x1="640" y1="380" x2="1030" y2="750"/><line x1="640" y1="380" x2="1200" y2="750"/><line x1="640" y1="380" x2="1600" y2="750"/>
+  <line x1="0" y1="470" x2="1200" y2="470" stroke-opacity=".18"/><line x1="0" y1="560" x2="1200" y2="560" stroke-opacity=".22"/>
+  <line x1="0" y1="665" x2="1200" y2="665" stroke-opacity=".28"/>
+</g>
+<ellipse cx="640" cy="560" rx="170" ry="34" fill="#ff0a2c" opacity=".45" filter="url(#glow)"/>
+<polygon points="640,300 740,358 640,416 540,358" fill="url(#hot)"/>
+<polygon points="540,358 640,416 640,528 540,470" fill="url(#face)"/>
+<polygon points="640,416 740,358 740,470 640,528" fill="#5e0511"/>
+<polygon points="640,300 740,358 640,416 540,358" fill="#fff" opacity=".08"/>
+<line x1="640" y1="300" x2="640" y2="416" stroke="#fff" stroke-opacity=".3"/>
+
+<g transform="translate(120 96)">
+  <rect width="320" height="558" rx="52" fill="#050506" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+  <rect x="16" y="16" width="288" height="526" rx="38" fill="#09090b"/>
+  <rect x="128" y="30" width="64" height="16" rx="8" fill="#000"/>
+  <rect x="0" y="0" width="320" height="558" rx="52" fill="url(#floorfade)" opacity=".4"/>
+  <g stroke="#fff" stroke-opacity=".08" stroke-width="1">
+    <line x1="16" y1="200" x2="304" y2="200"/><line x1="16" y1="330" x2="304" y2="330"/><line x1="16" y1="440" x2="304" y2="440"/>
+  </g>
+  <circle cx="160" cy="278" r="92" fill="none" stroke="#fff" stroke-opacity=".25" stroke-dasharray="6 8"/>
+  <polygon points="160,226 206,252 160,278 114,252" fill="url(#hot)"/>
+  <polygon points="114,252 160,278 160,330 114,304" fill="url(#face)"/>
+  <polygon points="160,278 206,252 206,304 160,330" fill="#5e0511"/>
+  <rect x="34" y="446" width="252" height="68" rx="18" fill="#fff" opacity=".05"/>
+  <rect x="54" y="466" width="120" height="10" rx="5" fill="#fff" opacity=".3"/>
+  <rect x="54" y="484" width="180" height="8" rx="4" fill="#fff" opacity=".12"/>
+</g>
+<path d="M440 375 C500 330 520 330 540 332" fill="none" stroke="#ff0a2c" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 6"/>
+
+<g transform="translate(790 150)">
+  <rect width="300" height="120" rx="20" fill="#fff" opacity=".05" stroke="#fff" stroke-opacity=".14"/>
+  <text x="24" y="44" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#ff7a62" letter-spacing="2">ANCHORED</text>
+  <text x="24" y="82" font-family="Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#f5f2f2">Cube, 0.4 m</text>
+  <text x="24" y="104" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a39a9c">Locked to the floor</text>
+</g>
+<g transform="translate(790 470)">
+  <rect width="300" height="120" rx="20" fill="#fff" opacity=".04" stroke="#fff" stroke-opacity=".1"/>
+  <rect x="24" y="30" width="200" height="12" rx="6" fill="#fff" opacity=".2"/>
+  <rect x="24" y="54" width="250" height="8" rx="4" fill="#fff" opacity=".1"/>
+  <rect x="24" y="74" width="170" height="8" rx="4" fill="#fff" opacity=".1"/>
+</g>
+</svg>

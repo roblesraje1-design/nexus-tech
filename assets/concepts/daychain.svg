@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="DayChain concept render">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#140407"/><stop offset="1" stop-color="#010101"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a4c"/><stop offset=".55" stop-color="#ff0a2c"/><stop offset="1" stop-color="#8f0716"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<ellipse cx="600" cy="170" rx="300" ry="150" fill="#ff0a2c" opacity=".22" filter="url(#glow)"/>
+
+<circle cx="600" cy="170" r="92" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="12"/>
+<circle cx="600" cy="170" r="92" fill="none" stroke="url(#hot)" stroke-width="12" stroke-linecap="round" stroke-dasharray="356 578" transform="rotate(-90 600 170)"/>
+<text x="600" y="182" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="40" font-weight="600" fill="#f5f2f2">13:20</text>
+<text x="600" y="210" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a39a9c" letter-spacing="2">FOCUS LEFT 22 MIN</text>
+
+<line x1="150" y1="430" x2="1050" y2="430" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+<g stroke="#ff0a2c" stroke-opacity=".5" stroke-width="3">
+  <line x1="330" y1="430" x2="370" y2="430"/><line x1="590" y1="430" x2="630" y2="430"/><line x1="850" y1="430" x2="890" y2="430"/>
+</g>
+
+<g transform="translate(110 340)">
+  <rect width="220" height="180" rx="34" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+  <text x="24" y="44" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#a39a9c">09:00</text>
+  <text x="24" y="92" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#f5f2f2">Focus</text>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".1"/>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".5"/>
+</g>
+<g transform="translate(370 340)">
+  <rect width="220" height="180" rx="34" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+  <text x="24" y="44" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#a39a9c">10:30</text>
+  <text x="24" y="92" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#f5f2f2">Break</text>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".1"/>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".5"/>
+</g>
+<g transform="translate(630 340)">
+  <rect x="-14" y="-14" width="248" height="208" rx="46" fill="#ff0a2c" opacity=".3" filter="url(#glow)"/>
+  <rect width="220" height="180" rx="34" fill="url(#hot)"/>
+  <text x="24" y="44" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#fff" opacity=".8">13:00</text>
+  <text x="24" y="92" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#fff">Lunch call</text>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".25"/>
+  <rect x="24" y="130" width="106" height="8" rx="4" fill="#fff"/>
+</g>
+<g transform="translate(890 340)">
+  <rect width="220" height="180" rx="34" fill="url(#glass)" stroke="#fff" stroke-opacity=".1" stroke-dasharray="6 8"/>
+  <text x="24" y="44" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#6b6365">14:00</text>
+  <text x="24" y="92" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="700" fill="#a39a9c">Next</text>
+  <rect x="24" y="130" width="172" height="8" rx="4" fill="#fff" opacity=".08"/>
+</g>
+
+<g transform="translate(110 580)" font-family="Inter, system-ui, sans-serif">
+  <rect width="1000" height="60" rx="18" fill="#fff" opacity=".03" stroke="#fff" stroke-opacity=".08"/>
+  <text x="26" y="37" font-size="15" fill="#a39a9c">Each block starts the next one when it ends</text>
+  <circle cx="960" cy="30" r="6" fill="#ff0a2c"/>
+</g>
+</svg>

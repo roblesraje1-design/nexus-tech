@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="ArcOS concept render">
+<defs>
+<radialGradient id="bg" cx="50%" cy="25%" r="85%"><stop offset="0" stop-color="#150407"/><stop offset="1" stop-color="#010101"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a3c"/><stop offset=".5" stop-color="#ff0a2c"/><stop offset="1" stop-color="#8f0716"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<ellipse cx="860" cy="250" rx="280" ry="190" fill="#ff0a2c" opacity=".3" filter="url(#glow)"/>
+<rect x="0" y="0" width="1200" height="40" fill="#fff" opacity=".03"/>
+<circle cx="24" cy="20" r="5" fill="url(#hot)"/>
+<rect x="44" y="16" width="70" height="8" rx="4" fill="#fff" opacity=".25"/>
+<rect x="1100" y="16" width="70" height="8" rx="4" fill="#fff" opacity=".25"/>
+
+<g transform="translate(150 120)">
+  <rect width="660" height="440" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity=".14"/>
+  <circle cx="28" cy="28" r="6" fill="#ff0a2c"/><circle cx="48" cy="28" r="6" fill="#fff" opacity=".2"/><circle cx="68" cy="28" r="6" fill="#fff" opacity=".2"/>
+  <line x1="0" y1="56" x2="660" y2="56" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="22" y="78" width="150" height="340" rx="14" fill="#fff" opacity=".04"/>
+  <rect x="40" y="100" width="110" height="12" rx="6" fill="#fff" opacity=".22"/>
+  <rect x="40" y="128" width="90" height="10" rx="5" fill="#fff" opacity=".12"/>
+  <rect x="40" y="150" width="104" height="10" rx="5" fill="#fff" opacity=".12"/>
+  <rect x="200" y="84" width="420" height="16" rx="8" fill="#fff" opacity=".22"/>
+  <rect x="200" y="114" width="300" height="12" rx="6" fill="#fff" opacity=".12"/>
+  <rect x="200" y="176" width="130" height="96" rx="14" fill="url(#hot)"/>
+  <rect x="346" y="176" width="130" height="96" rx="14" fill="#fff" opacity=".06"/>
+  <rect x="492" y="176" width="128" height="96" rx="14" fill="#fff" opacity=".06"/>
+  <rect x="200" y="300" width="420" height="100" rx="14" fill="#000" opacity=".35"/>
+  <polyline points="220,370 260,350 300,362 340,326 380,338 420,306 460,318 500,286 540,300 600,270" fill="none" stroke="#ff2a44" stroke-width="3"/>
+</g>
+
+<g transform="translate(560 330)">
+  <rect width="480" height="300" rx="22" fill="#0a0a0c" stroke="#fff" stroke-opacity=".2"/>
+  <rect x="0" y="0" width="480" height="48" rx="22" fill="#fff" opacity=".05"/>
+  <circle cx="26" cy="24" r="6" fill="#ff0a2c"/><circle cx="46" cy="24" r="6" fill="#fff" opacity=".2"/><circle cx="66" cy="24" r="6" fill="#fff" opacity=".2"/>
+  <rect x="28" y="72" width="240" height="12" rx="6" fill="#fff" opacity=".18"/>
+  <rect x="28" y="96" width="380" height="10" rx="5" fill="#fff" opacity=".1"/>
+  <rect x="28" y="116" width="340" height="10" rx="5" fill="#fff" opacity=".1"/>
+  <rect x="28" y="150" width="424" height="122" rx="14" fill="#fff" opacity=".04"/>
+  <path d="M40 240 C90 200 120 255 170 220 S260 180 300 210 S390 170 440 190" fill="none" stroke="url(#hot)" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<g transform="translate(330 600)">
+  <rect width="540" height="84" rx="26" fill="#fff" opacity=".06" stroke="#fff" stroke-opacity=".12"/>
+  <rect x="26" y="14" width="56" height="56" rx="16" fill="url(#hot)"/>
+  <rect x="100" y="14" width="56" height="56" rx="16" fill="#fff" opacity=".12"/>
+  <rect x="174" y="14" width="56" height="56" rx="16" fill="#fff" opacity=".12"/>
+  <rect x="248" y="14" width="56" height="56" rx="16" fill="#fff" opacity=".12"/>
+  <rect x="322" y="14" width="56" height="56" rx="16" fill="#fff" opacity=".12"/>
+  <rect x="396" y="14" width="56" height="56" rx="16" fill="#fff" opacity=".12"/>
+  <circle cx="270" cy="92" r="2.5" fill="#ff0a2c"/>
+</g>
+</svg>

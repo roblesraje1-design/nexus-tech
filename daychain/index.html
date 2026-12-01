@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DayChain · Nexus Tech</title>
+  <meta name="description" content="DayChain is an Android day planner from Nexus Tech that runs your day as a chain of timed blocks. In progress.">
+  <link rel="icon" href="../assets/nexus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../index.html" aria-label="Nexus Tech home"><img src="../assets/nexus-logo.svg" alt="Nexus Tech"></a>
+    <nav aria-label="Primary">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#studio">Studio</a>
+      <a href="https://github.com/roblesraje1-design" class="keep" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero compact">
+    <img class="mark" src="../assets/nexus-mark.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="chip reveal">In progress</p>
+      <h1 class="reveal d1" style="margin-top:26px">DayChain</h1>
+      <p class="lead reveal d2">An Android day planner that runs your day as a chain of timed blocks. When one block ends, the next one starts on its own, with a sound.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>How a day runs</h2>
+        <p class="small" style="margin-top:18px">An example chain, from wake-up to the last task. Anchor blocks stay pinned to a clock time, so a lunch call never slides.</p>
+      </div>
+      <div class="chainviz reveal d1" aria-label="Example day chain">
+        <div class="blk"><span>Wake<small>Alarm starts the chain</small></span><time>07:00</time></div>
+        <div class="blk"><span>Focus<small>Deep work</small></span><time>50 min</time></div>
+        <div class="blk"><span>Break<small>Stretch, water</small></span><time>10 min</time></div>
+        <div class="blk anchor"><span>Lunch call<small>Pinned to 13:00</small></span><time>13:00</time></div>
+        <div class="blk"><span>Focus<small>Next block starts when this ends</small></span><time>45 min</time></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What it does</h2>
+        <p>Built around one idea: the day should keep moving without you checking the clock.</p>
+      </div>
+      <div class="feats">
+        <div class="feat reveal"><div class="dot"></div><h3>Self-running chains</h3><p>Each block hands off to the next, with a sound at every change.</p></div>
+        <div class="feat reveal d1"><div class="dot"></div><h3>Wake alarm</h3><p>An alarm starts the chain, so the day begins without a separate setup step.</p></div>
+        <div class="feat reveal d2"><div class="dot"></div><h3>Anchors that hold</h3><p>Pinned blocks keep their time. When the day runs late, you choose: compress the blocks before them, warn, or ask.</p></div>
+        <div class="feat reveal"><div class="dot"></div><h3>Pause, skip, +5</h3><p>Pause a block, skip it, or add five minutes without rebuilding the chain.</p></div>
+        <div class="feat reveal d1"><div class="dot"></div><h3>Standby screen</h3><p>A full-screen view with an animated display that keeps the screen awake during a session.</p></div>
+        <div class="feat reveal d2"><div class="dot"></div><h3>Background service</h3><p>The chain runs as an Android foreground service, so it keeps going when the app is in the background.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>Built with</h2>
+      </div>
+      <div class="stack reveal d1">
+        <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Android 8.0+ (API 26)</span><span>Foreground service</span></div>
+        <p class="small" style="margin-top:14px">DayChain is still in progress and not ready for release. Source will be linked here once it's public.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/nexus-logo.svg" alt="Nexus Tech">
+    <nav aria-label="Footer">
+      <a href="../index.html">Back to Nexus Tech</a>
+      <a href="https://github.com/roblesraje1-design" rel="noopener">GitHub</a>
+      <span>© 2026 Nexus Tech</span>
+    </nav>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

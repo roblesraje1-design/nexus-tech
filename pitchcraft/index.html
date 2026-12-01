@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PitchCraft · Nexus Tech</title>
+  <meta name="description" content="PitchCraft is a desktop app from Nexus Tech that turns voice and instrument pitch into MIDI. In progress.">
+  <link rel="icon" href="../assets/nexus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../index.html" aria-label="Nexus Tech home"><img src="../assets/nexus-logo.svg" alt="Nexus Tech"></a>
+    <nav aria-label="Primary">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#studio">Studio</a>
+      <a href="https://github.com/roblesraje1-design" class="keep" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero compact">
+    <img class="mark" src="../assets/nexus-mark.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="chip reveal">In progress</p>
+      <h1 class="reveal d1" style="margin-top:26px">PitchCraft</h1>
+      <p class="lead reveal d2">A desktop app that listens to your voice or instrument, tracks the pitch in real time, and sends the notes out as MIDI. Hear them back through a SoundFont.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <figure class="reveal">
+        <div class="frame"><img src="../assets/pitchcraft.png" alt="PitchCraft main window" width="1380" height="860" loading="lazy"></div>
+        <figcaption>PitchCraft's main window.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What it does</h2>
+        <p>Pitch in, MIDI out. The detection runs on the audio as it arrives.</p>
+      </div>
+      <div class="feats">
+        <div class="feat reveal"><div class="dot"></div><h3>Live pitch detection</h3><p>A YIN-based detector follows the pitch of what you play or sing.</p></div>
+        <div class="feat reveal d1"><div class="dot"></div><h3>MIDI out</h3><p>Detected notes go out as MIDI, so any synth or DAW can play them.</p></div>
+        <div class="feat reveal d2"><div class="dot"></div><h3>SoundFont playback</h3><p>Play your tracks back through FluidSynth with the SoundFont of your choice.</p></div>
+        <div class="feat reveal"><div class="dot"></div><h3>Chord detection</h3><p>An optional mode finds chords of two to four notes at once.</p></div>
+        <div class="feat reveal d1"><div class="dot"></div><h3>Tracks and recording</h3><p>Record notes into tracks and see them laid out on an arrangement view.</p></div>
+        <div class="feat reveal d2"><div class="dot"></div><h3>PipeWire audio</h3><p>Audio capture and playback run through PipeWire on Linux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>Built with</h2>
+      </div>
+      <div class="stack reveal d1">
+        <div class="tags"><span>C++17</span><span>Qt 6.4+</span><span>PipeWire</span><span>RtMidi (ALSA)</span><span>FluidSynth</span><span>YIN</span></div>
+        <p class="small" style="margin-top:14px">PitchCraft is still in progress. Source will be linked here once it's public.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/nexus-logo.svg" alt="Nexus Tech">
+    <nav aria-label="Footer">
+      <a href="../index.html">Back to Nexus Tech</a>
+      <a href="https://github.com/roblesraje1-design" rel="noopener">GitHub</a>
+      <span>© 2026 Nexus Tech</span>
+    </nav>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

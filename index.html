@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus Tech · We build the tools we want to use</title>
+  <meta name="description" content="Nexus Tech is our studio for hobby projects: ArcOS, AuraXR, DayChain, and PitchCraft.">
+  <link rel="icon" href="assets/nexus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="index.html" aria-label="Nexus Tech home"><img src="assets/nexus-logo.svg" alt="Nexus Tech"></a>
+    <nav aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#studio">Studio</a>
+      <a href="https://github.com/roblesraje1-design" class="keep" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img id="src" class="mark" src="assets/nexus-mark.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="chip active reveal">Studio</p>
+      <h1 class="reveal d1" style="margin-top:26px">We build the tools<br>we <span class="grad-text">want to use.</span></h1>
+      <p class="lead reveal d2">A small studio for hobby projects: a web operating system, a VR experiment, a day planner, and a pitch-to-MIDI tool. Some of it is already on GitHub; the rest is still in the workshop.</p>
+      <div class="btns reveal d3">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn ghost" href="https://github.com/roblesraje1-design" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap bay" id="bay">
+    <svg id="cables" aria-hidden="true"></svg>
+    <div class="grid" id="projects">
+
+      <a class="card reveal" data-cable href="arcos/">
+        <span class="socket"></span>
+        <div class="row"><span class="chip active">Active</span><span class="index">01</span></div>
+        <h3>ArcOS</h3>
+        <p>A standalone web operating system with full-screen productivity panels, live previews, and a custom app engine.</p>
+        <div class="more"><span>Open project →</span></div>
+      </a>
+
+      <a class="card reveal d1" data-cable href="auraxr/">
+        <span class="socket"></span>
+        <div class="row"><span class="chip active">Active</span><span class="index">02</span></div>
+        <h3>AuraXR</h3>
+        <p>Mobile VR and AR from a phone, with head tracking, camera passthrough, and anchored objects. Based on brenpoly's CardboardXR.</p>
+        <div class="more"><span>Open project →</span></div>
+      </a>
+
+      <a class="card reveal" data-cable href="daychain/">
+        <span class="socket"></span>
+        <div class="row"><span class="chip">In progress</span><span class="index">03</span></div>
+        <h3>DayChain</h3>
+        <p>An Android day planner that runs your day as a chain of timed blocks. Each block starts the next one when it ends.</p>
+        <div class="more"><span>Open project →</span></div>
+      </a>
+
+      <a class="card reveal d1" data-cable href="pitchcraft/">
+        <span class="socket"></span>
+        <div class="row"><span class="chip">In progress</span><span class="index">04</span></div>
+        <h3>PitchCraft</h3>
+        <p>A desktop app that listens to your voice or instrument, detects pitch, and sends it out as MIDI.</p>
+        <div class="more"><span>Open project →</span></div>
+      </a>
+
+    </div>
+  </div>
+
+  <section id="studio">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="chip">The studio</p>
+        <h2 style="margin-top:22px">Hobby projects, taken seriously.</h2>
+      </div>
+      <div class="reveal d1">
+        <p class="about-line">Nexus is an umbrella for the things we make on our own time. Some are experiments, some are tools we use daily, and some are still in the workshop. Each one gets its own page, its own status, and its own honest credits.</p>
+        <p class="small" style="margin-top:26px">Built by hand, shipped when it's ready.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/nexus-logo.svg" alt="Nexus Tech">
+    <nav aria-label="Footer">
+      <a href="https://github.com/roblesraje1-design" rel="noopener">GitHub</a>
+      <a href="#projects">Projects</a>
+      <span>© 2026 Nexus Tech</span>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

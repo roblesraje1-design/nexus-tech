@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AuraXR · Nexus Tech</title>
+  <meta name="description" content="AuraXR is Nexus Tech's mobile VR and AR project, based on brenpoly's CardboardXR.">
+  <link rel="icon" href="../assets/nexus-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;550;600;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../index.html" aria-label="Nexus Tech home"><img src="../assets/nexus-logo.svg" alt="Nexus Tech"></a>
+    <nav aria-label="Primary">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#studio">Studio</a>
+      <a href="https://github.com/roblesraje1-design" class="keep" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero compact">
+    <img class="mark" src="../assets/nexus-mark.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="chip active reveal">Active</p>
+      <h1 class="reveal d1" style="margin-top:26px">AuraXR</h1>
+      <p class="lead reveal d2">Mobile VR and AR from a phone and a cardboard viewer. Head tracking, camera passthrough, hand tracking, and objects that stay anchored to the room.</p>
+      <div class="btns reveal d3">
+        <a class="btn primary" href="https://github.com/roblesraje1-design/CardboardXR" rel="noopener">Our fork on GitHub</a>
+        <a class="btn ghost" href="https://brenpoly.github.io/CardboardXR/" rel="noopener">Original project page</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="note reveal">
+        <p><b>Based on CardboardXR by brenpoly.</b> AuraXR is built on <a href="https://github.com/brenpoly/CardboardXR" rel="noopener" style="color:var(--text);text-decoration:underline;text-underline-offset:3px">brenpoly/CardboardXR</a>, an open Unity project for Google Cardboard-style VR. Our fork is <a href="https://github.com/roblesraje1-design/CardboardXR" rel="noopener" style="color:var(--text);text-decoration:underline;text-underline-offset:3px">roblesraje1-design/CardboardXR</a>. The original project, its design, and its interactive pages are brenpoly's work. Thanks to brenpoly for building the foundation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <figure class="reveal">
+        <div class="frame" style="aspect-ratio:16/9">
+          <iframe src="https://www.youtube.com/embed/XtNmiTohUcs" title="CardboardXR demo video" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; gyroscope; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <figcaption>Demo video of the CardboardXR base project, by brenpoly.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What it does</h2>
+        <p>Phone-based VR and AR with no headset hardware beyond a cardboard viewer.</p>
+      </div>
+      <div class="feats">
+        <div class="feat reveal"><div class="dot"></div><h3>6DoF head tracking</h3><p>Full position and rotation tracking, from ARCore on Android and ARKit on iPhone.</p></div>
+        <div class="feat reveal d1"><div class="dot"></div><h3>Passthrough</h3><p>The camera feed sits behind your scene, so virtual objects appear in the real room.</p></div>
+        <div class="feat reveal d2"><div class="dot"></div><h3>Hand tracking</h3><p>Use your hands in the scene, with no controller.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>Built with</h2>
+      </div>
+      <div class="stack reveal d1">
+        <div class="tags"><span>Unity 6000.6.0f1</span><span>C#</span><span>ARCore</span><span>ARKit</span><span>Google Cardboard</span></div>
+        <p class="small" style="margin-top:14px">Built with Unity 6000.6.0f1, per the README. Tested on a Pixel 9 Pro and an iPhone 15 Pro (with LiDAR). The iPhone build needs a Mac with Xcode.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/nexus-logo.svg" alt="Nexus Tech">
+    <nav aria-label="Footer">
+      <a href="../index.html">Back to Nexus Tech</a>
+      <a href="https://github.com/roblesraje1-design" rel="noopener">GitHub</a>
+      <span>© 2026 Nexus Tech</span>
+    </nav>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

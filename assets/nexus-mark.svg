@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 56 400 400" role="img" aria-label="Nexus">
+<defs>
+<linearGradient id="hot" gradientUnits="userSpaceOnUse" x1="100" y1="92" x2="412" y2="420"><stop offset="0" stop-color="#ff8a66"/><stop offset=".5" stop-color="#f21d33"/><stop offset="1" stop-color="#b30c22"/></linearGradient>
+<linearGradient id="deep" gradientUnits="userSpaceOnUse" x1="145" y1="92" x2="412" y2="420"><stop offset="0" stop-color="#c8102a"/><stop offset="1" stop-color="#4a030c"/></linearGradient>
+<linearGradient id="stemL" gradientUnits="userSpaceOnUse" x1="100" y1="128" x2="172" y2="420"><stop offset="0" stop-color="#ff5a44"/><stop offset="1" stop-color="#7d0716"/></linearGradient>
+<linearGradient id="stemR" gradientUnits="userSpaceOnUse" x1="412" y1="384" x2="340" y2="92"><stop offset="0" stop-color="#8a0818"/><stop offset="1" stop-color="#ff6a4e"/></linearGradient>
+</defs>
+<polygon points="100,128 172,234 172,420 100,420" fill="url(#stemL)"/>
+<polygon points="136,181 172,234 172,420 136,420" fill="#000" opacity=".22"/>
+<polygon points="412,384 340,278 340,92 412,92" fill="url(#stemR)"/>
+<polygon points="376,331 340,278 340,92 376,92" fill="#000" opacity=".22"/>
+<polygon points="100,92 145,92 367,420 322,420" fill="url(#hot)"/>
+<polygon points="145,92 190,92 412,420 367,420" fill="url(#deep)"/>
+</svg>
